@@ -59,7 +59,3 @@
 50 Sherlocks Completion Badge - https://labs.hackthebox.com/achievement/badge/3497415/245
 
 
-# CTF's from the CyLab Security Academy
-## Challenges Solved
-**Challenge Name** - ***Category*** - **Event**
-1. Undo - *General Skills* - picoCTF 2026
