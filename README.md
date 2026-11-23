@@ -60,6 +60,6 @@
 
 
 # CTF's from the CyLab Security Academy
-## Challenge Solved
+## Challenges Solved
 **Challenge Name** - ***Category*** - **Event**
-1. Undo - General Skills - picoCTF 2026
+1. Undo - *General Skills* - picoCTF 2026
