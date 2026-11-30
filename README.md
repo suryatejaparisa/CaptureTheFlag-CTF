@@ -1,4 +1,17 @@
 # CTF's from the Hack The Box
+ ______________________________________________________________
+/  _   _            _      _____ _            ____             \
+| | | | | __ _  ___| | __ |_   _| |__   ___  | __ )  _____  __ |
+| | |_| |/ _` |/ __| |/ /   | | | '_ \ / _ \ |  _ \ / _ \ \/ / |
+| |  _  | (_| | (__|   <    | | | | | |  __/ | |_) | (_) >  <  |
+| |_| |_|\__,_|\___|_|\_\   |_| |_| |_|\___| |____/ \___/_/\_\ |
+\                                                              /
+ --------------------------------------------------------------
+        \   ^__^
+         \  (oo)\_______
+            (__)\       )\/\
+                ||----w |
+                ||     ||
 ## Sherlocks Solved
 **Sherlock Name** - ***Category*** - **<ins>Certificate Link</ins>**
 1. Brutus - *DFIR* - https://labs.hackthebox.com/achievement/sherlock/3497415/631
@@ -57,5 +70,6 @@
 54.  dOOMs Day - *DFIR* - https://labs.hackthebox.com/achievement/sherlock/3497415/1935
 
 50 Sherlocks Completion Badge - https://labs.hackthebox.com/achievement/badge/3497415/245
+
 
 
