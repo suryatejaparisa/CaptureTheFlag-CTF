@@ -58,4 +58,4 @@
 
 50 Sherlocks Completion Badge - https://labs.hackthebox.com/achievement/badge/3497415/245
 
-![Alt HTB](https://github.com/suryatejaparisa/CaptureTheFlag-CTF/blob/main/HTB.PNG)
+![HTB](https://github.com/suryatejaparisa/CaptureTheFlag-CTF/blob/main/HTB.PNG)
