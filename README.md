@@ -57,6 +57,7 @@
 54.  dOOMs Day - *DFIR* - https://labs.hackthebox.com/achievement/sherlock/3497415/1935
 
 50 Sherlocks Completion Badge - https://labs.hackthebox.com/achievement/badge/3497415/245
+
  ______________________________________________________________
 /  _   _            _      _____ _            ____             \
 | | | | | __ _  ___| | __ |_   _| |__   ___  | __ )  _____  __ |
